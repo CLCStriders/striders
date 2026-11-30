@@ -50,8 +50,8 @@ We change the route every few weeks. Other routes we use include:
   - 8M - Gmap / [GPX](assets/gpx/8m_Summer_Route_Pittville_Park_Racecourse.gpx)
 
 - Warden Hill & Hatherley
-  - 4M - [Gmap](https://www.gmap-pedometer.com/?r=6085072) / [GPX](assets/gpx/4m_Warden_Hill_Hatherley.gpx)
-  - 6M - [Gmap](https://www.gmap-pedometer.com/?r=6085063) / [GPX](assets/gpx/6m_Warden_Hill_Hatherley.gpx)
+  - 4M - [Gmap](https://www.gmap-pedometer.com/?r=6085072) / [GPX](assets/gpx/4m_Warden_Hill_Hatherley2026.gpx)
+  - 6M - [Gmap](https://www.gmap-pedometer.com/?r=6085063) / [GPX](assets/gpx/6m_Warden_Hill_Hatherley2026.gpx)
 
 #### Wednesdays – Interval sessions
 
