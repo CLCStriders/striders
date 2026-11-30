@@ -20,10 +20,10 @@ A sociable 4 or 6 mile run in groups of different paces, each with an experience
 
 ##### Current Monday routes:
 - Christmas Lights
-  - 4.5M / 7km - [OnTheGoMap](https://onthegomap.com/?route=01a22bd7-687b-70f6-8fb7-d9987676fe9e&context=share)
-<iframe width="425" height="350" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://onthegomap.com/?route=01a22bd7-687b-70f6-8fb7-d9987676fe9e&amp;context=embed"></iframe><br/>
+  - 4.5M / 7km - [OnTheGoMap](https://onthegomap.com/?route=01a22bd7-687b-70f6-8fb7-d9987676fe9e&context=share) / [GPX](assets/gpx/4.5m_Christmas_Lights_2026.gpx)
+ <iframe width="425" height="350" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://onthegomap.com/?route=01a22bd7-687b-70f6-8fb7-d9987676fe9e&amp;context=embed"></iframe><br/>
     
-  - 6M / 10km - [OnTheGoMap](https://onthegomap.com/?route=01a22bd8-c204-7f89-948c-044e865d4c8b&context=share) 
+  - 6M / 10km - [OnTheGoMap](https://onthegomap.com/?route=01a22bd8-c204-7f89-948c-044e865d4c8b&context=share) / [GPX](assets/gpx/6m_Christmas_Lights_2026.gpx)
 <iframe width="425" height="350" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://onthegomap.com/?route=01a22bd8-c204-7f89-948c-044e865d4c8b&amp;context=embed"></iframe><br/>
     
 We change the route every few weeks. Other routes we use include:
@@ -33,8 +33,8 @@ We change the route every few weeks. Other routes we use include:
   - 6M - [Gmap](https://www.gmap-pedometer.com/?r=7305262) / GPX
 
 - Christmas lights
-  - 4M - [Gmap](https://www.gmap-pedometer.com/?r=7428607) / GPX
-  - 6M - [Gmap](https://www.gmap-pedometer.com/?r=7428605) / [GPX](assets/gpx/6m_Christmas_Lights.gpx)
+  - 4M - [Gmap](https://www.gmap-pedometer.com/?r=7428607) / [GPX](assets/gpx/4.5m_Christmas_Lights_2026.gpx)
+  - 6M - [Gmap](https://www.gmap-pedometer.com/?r=7428605) / [GPX](assets/gpx/6m_Christmas_Lights_2026.gpx)
 
 - Honeybourne & Hewlett Rd / Hales Road
   - 4M / 6km - [OnTheGoMap](https://onthegomap.com/s/vuj0q5ek)
