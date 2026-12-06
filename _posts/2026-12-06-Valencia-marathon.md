@@ -1,5 +1,5 @@
 ---
-title: 'CLC Striders race report for the Valencia Marathon - Sunday 6 December 2026'
+title: 'Valencia Marathon - Sunday 6 December 2026'
 layout: post
 categories:
   - Race reports

@@ -1,5 +1,5 @@
 ---
-title: 'CLC Striders race report for the Birmingham and Midlands League XC - Saturday 5 December 2026'
+title: 'Birmingham and Midlands League XC - Saturday 5 December 2026'
 layout: post
 categories:
   - Race reports

@@ -1,5 +1,5 @@
 ---
-title: 'CLC Striders race report for Sunday 29 November 2026'
+title: 'Newport and Leeds 10k's - Sunday 29 November 2026'
 layout: post
 categories:
   - Race reports
